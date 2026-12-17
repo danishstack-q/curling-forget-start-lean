@@ -76,3 +76,7 @@ No proof uses `sorry`, `native_decide` or any axiom beyond Lean's standard three
 ## Provenance
 
 The proofs were developed with the assistance of an AI system (Claude, Anthropic) and checked with Lean. The paper has not yet been refereed.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

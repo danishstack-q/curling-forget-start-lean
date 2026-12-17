@@ -1,0 +1,7 @@
+{
+  "title": "Lean 4 proof that curling sequences over {2,3} forget their start",
+  "upload_type": "software",
+  "description": "Lean 4 (v4.36.0, core library only) files that check the main theorem of the paper \"Curling sequences over {2,3} forget their start\": for a seed over {2,3} whose curling sequence never produces a 1, only finitely many steps reach back into the seed.",
+  "creators": [{"name": "Mukhi, Danish"}],
+  "keywords": ["curling number", "Lean 4", "formal verification", "combinatorics on words"]
+}
