@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25342837.svg)](https://doi.org/10.5281/zenodo.25342837)
 
-Lean 4 formalization accompanying the paper *Curling sequences over {2,3} forget their start* by Danish Mukhi (preprint: [doi:10.5281/zenodo.25343428](https://doi.org/10.5281/zenodo.25343428)).
+Lean 4 formalization accompanying the paper *Curling sequences over {2,3} forget their start* by Danish Mukhi (preprint: [doi:10.5281/zenodo.25343428](https://doi.org/10.5281/zenodo.25343428); PDF: [curling-forget-start.pdf](curling-forget-start.pdf)).
 
 For a finite word *S*, the curling sequence of *S* repeatedly appends the curling number of the current word. The Curling Number Conjecture says that a 1 is always appended eventually. The paper shows the following. If a seed *S* over {2,3} never produces a 1, then only finitely many steps are *reach-backs*, that is, steps *j* with cn(*W_j*) > cn(*T_j*), where *W_j* = *S T_j* and *T_j* is the appended part. The key lemma: at most three cubes that end after the seed begin at any single position. **The conjecture itself remains open.**
 
